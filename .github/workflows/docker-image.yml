@@ -40,6 +40,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
+          file: vaultwarden/Dockerfile
           push: true
           tags: |
             ghcr.io/${{ github.repository_owner }}/vaultwarden-slim:${{ steps.version.outputs.version }}
